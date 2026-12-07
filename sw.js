@@ -1,6 +1,14 @@
 /* WASALNI PWA shell cache V10. Supabase/API requests are never cached. */
 const CACHE_NAME = 'wasalni-shell-cross-platform-v10';
-const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/icon.svg'];
+const APP_SHELL = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './أيقونات/icon-192.png',
+  './أيقونات/icon-512.png',
+  './أيقونات/apple-touch-icon.png',
+  './أيقونات/icon.svg'
+];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
