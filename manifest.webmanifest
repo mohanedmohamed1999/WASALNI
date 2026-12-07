@@ -17,25 +17,25 @@
   "theme_color": "#080808",
   "icons": [
   {
-    "src": "./icons/icon-192.png",
+    "src": "./أيقونات/icon-192.png",
     "sizes": "192x192",
     "type": "image/png",
     "purpose": "any"
   },
   {
-    "src": "./icons/icon-512.png",
+    "src": "./أيقونات/icon-512.png",
     "sizes": "512x512",
     "type": "image/png",
     "purpose": "any"
   },
   {
-    "src": "./icons/icon-512.png",
+    "src": "./أيقونات/icon-512.png",
     "sizes": "512x512",
     "type": "image/png",
     "purpose": "maskable"
   },
   {
-    "src": "./icons/icon.svg",
+    "src": "./أيقونات/icon.svg",
     "sizes": "any",
     "type": "image/svg+xml",
     "purpose": "any"
