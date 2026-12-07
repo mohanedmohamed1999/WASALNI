@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="100" fill="#080808"/>
+<rect x="24" y="24" width="464" height="464" rx="82" fill="none" stroke="#d9a923" stroke-width="18"/>
+<path d="M115 130h92v92h-92zM305 130h92v92h-92zM115 290h92v92h-92z" fill="none" stroke="#f1c84f" stroke-width="22"/>
+<path d="M255 130h40v40h-40zM255 190h40v40h-40zM255 290h40v40h-40zM305 290h92v92h-92z" fill="#f1c84f"/>
+<text x="256" y="458" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#f1c84f" text-anchor="middle">WASALNI</text>
+</svg>
