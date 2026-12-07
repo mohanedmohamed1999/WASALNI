@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102a43"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="وصلني"><title>WASALNI | وصلني</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=5">
+<meta name="theme-color" content="#080808"><meta name="mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="WASALNI"><title>WASALNI | وصلني</title>
 <style>
 :root{--navy:#102a43;--blue:#176b87;--bg:#f3f6f9;--ink:#172b4d;--muted:#65758b;--line:#dce4ec;--red:#b42318;--green:#087443}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}
@@ -19,11 +19,10 @@ button.secondary{background:#e8eef4;color:var(--navy)}button.danger{background:#
 .status.error{background:#fff0ef;color:var(--red)}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .customer{border:1px solid var(--line);border-radius:12px;padding:13px;margin-top:10px;display:flex;justify-content:space-between;gap:10px;align-items:center}
 .customer strong{display:block;margin-bottom:5px}.customer small{color:var(--muted)}
-.campaign{background:#fff;border:3px solid #087443;border-radius:18px;padding:20px 16px;margin-bottom:16px;text-align:center;box-shadow:0 5px 18px #08744312}.campaign h2{color:#087443;font-size:21px;margin:0 0 10px}.campaign p{font-size:15px;line-height:1.9;margin:0 0 15px;color:#172b4d}.campaign-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.campaign-btn{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:10px;border-radius:11px;color:#fff;text-decoration:none;font-weight:bold;font-size:14px}.campaign-btn.whatsapp{background:#159b55}.campaign-btn.facebook{background:#176b87}@media(max-width:360px){.campaign-actions{grid-template-columns:1fr}}
-.profile{max-width:560px;margin:35px auto}.profile .brand{font-weight:bold;color:var(--blue);font-size:14px;letter-spacing:1px}
-.public-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:16px 0 18px}
+.profile{max-width:560px;margin:24px auto;color:#f7f2e8}.profile>.card{background:#101010;border:1px solid #9b792d;border-radius:20px;padding:0 20px 22px;overflow:hidden;box-shadow:0 12px 35px #0005}.profile .brand{font-weight:bold;color:#d8b65a;font-size:14px;letter-spacing:1px;padding:18px 0 12px}.profile-hero{height:170px;margin:0 -20px 18px;background:radial-gradient(ellipse at 50% 20%,#4a3917 0%,#17130b 45%,#080808 100%);background-size:cover;background-position:center;border-bottom:1px solid #9b792d;position:relative}.profile-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 45%,#101010 100%)}.profile .profile-photo{width:122px;height:122px;border:4px solid #c7a34b;position:relative;margin:-72px auto 12px;z-index:1;background:#161616}.profile h1{color:#fff1c5;text-align:center;font-size:27px;margin:10px 0 20px}.profile .data{border-bottom:1px solid #493b1e}.profile .data span{color:#c8b987}.profile .data strong,.profile .data a{color:#f1d68c}.profile .muted{color:#c2b994}.profile .public-action{border:1px solid #b28d3c;min-height:82px;font-size:14px}.profile .public-action.call{background:#17452f}.profile .public-action.whatsapp{background:#155c39}.profile .public-action.report{background:#6c511b;color:#fff5d7}.profile .foot{color:#b9a46e}.verified-mark{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#1688e8;color:white;font-size:14px;vertical-align:middle;margin-right:7px;box-shadow:0 0 0 2px #101010}.profile .card:has(.profile-hero){padding-top:0}
+.public-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:16px 0 18px}
 .public-action{display:flex;min-height:76px;align-items:center;justify-content:center;flex-direction:column;gap:6px;padding:10px 6px;border-radius:12px;color:#fff;text-decoration:none;text-align:center;font-size:13px;font-weight:bold;box-shadow:0 3px 10px #102a4314}
-.public-action .action-icon{font-size:23px;line-height:1}.public-action.call{background:#087443}.public-action.whatsapp{background:#159b55}
+.public-action .action-icon{font-size:23px;line-height:1}.public-action.call{background:#087443}.public-action.whatsapp{background:#159b55}.public-action.report{background:#176b87;border:0;width:100%;font-family:inherit;cursor:pointer}
 .public-action.disabled{opacity:.4;pointer-events:none;filter:grayscale(1)}
 @media(max-width:420px){.public-actions{gap:6px}.public-action{font-size:11px;min-height:70px;padding:8px 3px}}
 .profile h1{font-size:26px;margin:10px 0 20px}.data{padding:13px 0;border-bottom:1px solid var(--line)}
@@ -41,14 +40,50 @@ button.secondary{background:#e8eef4;color:var(--navy)}button.danger{background:#
 .nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .nav button{background:#e8eef4;color:var(--navy)}
 .nav button.active{background:var(--navy);color:white}
-.customer-state{font-size:12px;color:var(--muted);margin-top:6px}
+.report-item{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px;background:#fff}.report-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}.report-meta{color:var(--muted);font-size:12px;line-height:1.8}.report-message{white-space:pre-wrap;line-height:1.8;margin:10px 0}.report-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.report-controls select{padding:9px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:white}.customer-state{font-size:12px;color:var(--muted);margin-top:6px}
 @media(max-width:620px){.grid,.stats,.home-actions{grid-template-columns:1fr}header{padding:18px}.customer{align-items:flex-start;flex-direction:column}.topline{align-items:flex-start;flex-direction:column}}
+
+/* Final black-and-gold QR profile */
+.profile{max-width:560px;margin:18px auto;color:#f7f2e8}.profile>.card{background:radial-gradient(ellipse at 50% 0%,#211b0c 0%,#080808 45%,#050505 100%);border:2px solid #b88a24;border-radius:26px;padding:18px 18px 24px;overflow:hidden;box-shadow:0 0 24px #d99b2440,inset 0 0 24px #d99b2412}
+.profile .brandline{text-align:center;border-bottom:2px solid #c89b32;padding:4px 0 14px;margin-bottom:15px}.profile .brand{font-size:25px;font-weight:900;color:#f1c84f;letter-spacing:.5px;padding:0}.brand-sub{font-size:15px;color:#f7edcf;margin-top:5px}.promise{border:2px solid #e9bf35;border-radius:16px;text-align:center;color:#ffdf76;font-weight:bold;padding:12px 8px;margin:14px 0 18px;font-size:17px;box-shadow:0 0 12px #d8a62255}
+.profile-hero{height:120px;margin:0 -18px -42px;background:radial-gradient(ellipse at 50% 20%,#72531a 0%,#17130b 48%,#080808 100%);background-size:cover;background-position:center;border-bottom:1px solid #9b792d;position:relative}.profile-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 35%,#080808 100%)}.profile .profile-photo{width:142px;height:142px;border:5px solid #e3b52e;position:relative;margin:0 auto 10px;z-index:1;background:#161616;box-shadow:0 0 18px #e8b92c88}.profile h1{color:#fff;text-align:center;font-size:29px;margin:8px 0 3px}.profile-role{text-align:center;color:#f4d77e;font-size:17px;margin-bottom:18px}.verified-mark{width:27px;height:27px;background:#1688e8;color:white;font-size:17px;box-shadow:0 0 0 2px #080808;margin-right:8px}
+.primary-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.profile .public-action{min-height:88px;border:2px solid #e8bd32;border-radius:22px;font-size:22px;box-shadow:0 0 13px #e6b92b55}.profile .public-action.call,.profile .public-action.whatsapp{background:linear-gradient(145deg,#19c829,#006b18);color:#fff}.profile .public-action .action-icon{font-size:30px}.social-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0}.social-tile,.utility-tile{border:2px solid #d9a923;border-radius:18px;min-height:105px;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;background:linear-gradient(145deg,#18140a,#050505);font-size:15px}.social-tile span,.utility-tile span{font-size:30px}.utility-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0}.utility-tile{min-height:100px;font:inherit;cursor:pointer}.payments{border:2px solid #d9a923;border-radius:22px;padding:14px;margin-top:16px}.payments h2{text-align:center;color:#f5d36d;margin:0 0 12px}.payment-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.payment-tile{min-height:76px;border-radius:17px;border:2px solid #d9a923;display:flex;align-items:center;justify-content:center;flex-direction:column;text-decoration:none;color:#fff;gap:3px}.payment-tile.instapay{background:linear-gradient(130deg,#32144f,#140d20);border-color:#bc72e8}.payment-tile.instapay b{font-size:32px;color:#d58aff;font-style:italic}.payment-tile.wallet{background:#211a08}.payment-tile.wallet b{font-size:27px;color:#f4c83c}.profile-report{margin-top:15px}.profile .public-action.report{width:100%;min-height:54px;background:#241b08;font-size:16px}.profile-note{text-align:center;color:#c9b77f;font-size:12px;margin:14px 0 0}.profile .data{display:none}
+@media(max-width:420px){.profile>.card{padding-left:12px;padding-right:12px}.profile-hero{margin-left:-12px;margin-right:-12px}.profile .brand{font-size:22px}.promise{font-size:15px}.profile .public-action{font-size:19px}.social-tile,.utility-tile{font-size:13px;min-height:88px}}
+
+
+/* iPhone / iPad Safari compatibility and icon polish */
+html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#080808}
+body{min-height:100vh;min-height:100dvh;padding-bottom:env(safe-area-inset-bottom)}
+.profile{width:100%;max-width:560px;margin:18px auto;padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}
+.profile>.card{ -webkit-overflow-scrolling:touch }
+.profile a,.profile button{-webkit-tap-highlight-color:transparent;touch-action:manipulation; -webkit-appearance:none;appearance:none}.profile a:focus-visible,.profile button:focus-visible{outline:3px solid #fff1a6;outline-offset:3px}
+.brand-icon{display:flex;align-items:center;justify-content:center;width:46px;height:46px}
+.brand-icon svg{display:block;width:100%;height:100%}
+.profile .public-action .brand-icon{width:48px;height:48px}
+.social-tile .brand-icon{width:52px;height:52px}
+.utility-tile .brand-icon{width:54px;height:54px}
+.wallet-graphic{display:flex;width:58px;height:48px;align-items:center;justify-content:center}
+.wallet-graphic svg{width:100%;height:100%}
+.profile .social-tile,.profile .utility-tile{border-width:2px;border-color:#e4b52c;box-shadow:0 0 12px #d9a62b30}
+@media(max-width:380px){
+ .profile>.card{padding-left:10px;padding-right:10px;border-radius:20px}
+ .profile .public-action{font-size:17px;min-height:82px}
+ .social-actions{gap:6px}
+ .social-tile,.utility-tile{font-size:12px;min-width:0;overflow-wrap:anywhere}
+ .social-tile .brand-icon{width:44px;height:44px}
+}
+@supports (-webkit-touch-callout:none){
+ body{min-height:-webkit-fill-available}
+ input,button,select,textarea{font-size:16px}
+ .profile{margin-top:calc(10px + env(safe-area-inset-top))}
+}
+
 </style>
 </head>
 <body>
-<header><div><h1>WASALNI | وصلني</h1><p>تواصل مباشر وسهل مع صاحب الغرض عبر رمز QR</p></div><div id="headerState" class="muted" style="color:#e5f1f5">جاهز للربط</div></header>
+<header><div><h1>WASALNI | وصلني</h1><p>بيانات تواصل سريعة وآمنة عبر رمز QR</p></div><div id="headerState" class="muted" style="color:#e5f1f5">جاهز للربط</div></header>
 <main class="wrap">
-<section id="setup" class="card hidden"><h2>إعداد الربط لأول مرة</h2><p class="muted">ضع بيانات مشروع Supabase مرة واحدة فقط.</p>
+<section id="setup" class="card"><h2>إعداد الربط لأول مرة</h2><p class="muted">ضع بيانات مشروع Supabase مرة واحدة فقط.</p>
 <div class="grid"><div class="field"><label>رابط المشروع (Project URL)</label><input id="sbUrl" placeholder="https://xxxx.supabase.co" dir="ltr"></div>
 <div class="field"><label>المفتاح العام (Publishable / anon key)</label><input id="sbKey" placeholder="sb_publishable_..." dir="ltr"></div></div>
 <div class="actions"><button id="saveConfig">حفظ الربط</button><button class="secondary" id="clearConfig">مسح البيانات المحفوظة</button></div>
@@ -56,26 +91,26 @@ button.secondary{background:#e8eef4;color:var(--navy)}button.danger{background:#
 <section id="login" class="card hidden"><h2>دخول لوحة التحكم</h2><p class="muted">حساب المدير تنشئه أنت من لوحة Supabase. التسجيل العام غير متاح من التطبيق.</p>
 <div class="grid"><div class="field"><label>البريد الإلكتروني</label><input id="email" type="email" autocomplete="username" dir="ltr"></div>
 <div class="field"><label>كلمة المرور</label><input id="password" type="password" autocomplete="current-password"></div></div>
-<div class="actions"><button id="loginBtn">دخول</button></div><div id="loginMsg" class="status">أدخل بيانات حساب المدير.</div></section>
+<div class="actions"><button id="loginBtn">دخول</button><button class="secondary" id="changeConfigBtn" type="button">تعديل رابط المشروع والمفتاح</button></div><div id="loginMsg" class="status">أدخل بيانات حساب المدير.</div></section>
 
 <section id="dashboard" class="hidden">
 <div class="card"><div class="topline"><div><h2 style="margin-bottom:5px">لوحة التحكم الرئيسية</h2><div class="muted">ملخص إدارة WASALNI</div></div><button class="secondary" id="logoutBtn">تسجيل الخروج</button></div></div>
 <div class="nav">
 <button id="homeTab" class="active">الرئيسية</button>
 <button id="customersTab">إدارة العملاء</button>
-
+<button id="reportsTab">البلاغات</button>
 </div>
 <section id="homeView">
 <div class="card"><h2>إحصائيات النظام</h2><div class="stats">
 <div class="stat"><div class="caption">إجمالي العملاء</div><div class="number" id="customerCount">—</div></div>
-
+<div class="stat"><div class="caption">إجمالي البلاغات</div><div class="number" id="reportCount">—</div></div>
 <div class="stat"><div class="caption">مرات فتح صفحات QR</div><div class="number" id="scanCount">—</div></div>
 </div><div id="statsMsg" class="muted" style="margin-top:10px">جارٍ تحميل الإحصائيات...</div></div>
-<div class="card"><h2>إدارة WASALNI</h2><p class="muted">ابدأ بإضافة عميل جديد أو إدارة العملاء ورموز QR.</p>
+<div class="card"><h2>إدارة WASALNI</h2><p class="muted">ابدأ بإضافة عميل جديد أو افتح قوائم الإدارة.</p>
 <div class="home-actions">
 <button id="addCustomerHome">＋ إضافة / تسجيل عميل جديد</button>
 <button class="secondary" id="manageCustomersHome">إدارة العملاء ورموز QR</button>
-
+<button class="secondary" id="manageReportsHome">عرض البلاغات</button>
 </div></div>
 </section>
 
@@ -85,106 +120,188 @@ button.secondary{background:#e8eef4;color:var(--navy)}button.danger{background:#
 <div class="field"><label>اسم العميل *</label><input id="name" placeholder="الاسم بالكامل"></div>
 <div class="field"><label>رقم الهاتف *</label><input id="phone" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr"></div>
 <div class="field"><label>رقم واتساب</label><input id="whatsapp" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr"></div>
-<div class="field"><label>اسم شخص الطوارئ</label><input id="emergencyName" placeholder="اسم شخص للطوارئ"></div>
-<div class="field"><label>رقم الطوارئ</label><input id="emergencyPhone" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr"></div>
-<div class="field"><label>صورة العميل <span id="photoRequiredMark">*</span></label><input id="photo" type="file" accept="image/*"><small class="muted">الصورة مطلوبة عند تسجيل عميل جديد، واختيارية عند التعديل إذا كانت هناك صورة محفوظة (بحد أقصى 1.5 ميجابايت).</small></div>
-</div><div id="photoPreview" class="muted"></div>
+<div class="field"><label>رابط فيسبوك</label><input id="facebookUrl" type="url" placeholder="https://facebook.com/..."></div>
+<div class="field"><label>رابط إنستجرام</label><input id="instagramUrl" type="url" placeholder="https://instagram.com/..."></div>
+<div class="field"><label>رابط تليجرام</label><input id="telegramUrl" type="url" placeholder="https://t.me/..."></div>
+<div class="field"><label>رابط الموقع على الخريطة</label><input id="locationUrl" type="url" placeholder="رابط Google Maps"></div>
+<div class="field"><label>رابط InstaPay</label><input id="instapayUrl" type="url" placeholder="رابط الدفع أو الحساب"></div>
+<div class="field"><label>رقم المحفظة الإلكترونية</label><input id="walletNumber" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr"></div>
+<div class="field"><label>صورة العميل</label><input id="photo" type="file" accept="image/*"><small class="muted">الصورة اختيارية (بحد أقصى 1.5 ميجابايت).</small></div>
+<div class="field"><label>صورة الغلاف (اختيارية)</label><input id="coverPhoto" type="file" accept="image/*"><small class="muted">إذا لم تضف صورة غلاف ستظهر الخلفية السوداء والذهبية تلقائيًا. الحد الأقصى 1.5 ميجابايت.</small></div>
+<div class="field"><label><input id="isVerified" type="checkbox" style="width:auto"> تفعيل علامة التوثيق الزرقاء</label><small class="muted">ستظهر العلامة فقط بجوار الاسم دون عبارة حساب موثق.</small></div>
+</div><div id="photoPreview" class="muted"></div><div id="coverPreview" class="muted"></div>
 <div class="actions"><button id="saveCustomer">حفظ العميل</button><button class="secondary hidden" id="cancelEdit">إلغاء</button><button class="secondary" id="cancelNew">إغلاق النموذج</button></div>
-<div id="formMsg" class="status">الاسم ورقم الهاتف والصورة مطلوبة عند تسجيل عميل جديد.</div></div>
+<div id="formMsg" class="status">الاسم ورقم الهاتف مطلوبان. الصور اختيارية.</div></div>
 <div class="card"><div class="topline"><h2 style="margin:0">العملاء المسجلون</h2><button class="secondary" id="refreshBtn">تحديث القائمة</button></div><div id="customersMsg" class="status" role="status">قائمة العملاء جاهزة للتحديث.</div><div id="customers"><div class="empty">جارٍ تحميل العملاء...</div></div></div>
 <div id="qrCard" class="card hidden"><div class="topline"><h2 style="margin:0">رمز QR للعميل</h2><button class="secondary" id="closeQr">إغلاق</button></div><div id="qrArea" class="qrbox"></div></div>
 </section>
 
-
+<section id="reportsView" class="hidden">
+<div class="card"><h2>إدارة البلاغات</h2><p class="muted">تفاصيل البلاغات الواردة وحالة متابعة كل بلاغ.</p>
+<div class="stat"><div class="caption">إجمالي البلاغات</div><div class="number" id="reportsPageCount">—</div></div>
+<div id="reportsMsg" class="status">جارٍ تحميل البلاغات...</div>
+<div id="reportsList"><div class="empty">جارٍ تحميل البلاغات...</div></div>
+<button class="secondary" id="refreshReports">تحديث البلاغات</button></div>
+</section>
 </section>
 
-<section id="publicProfile" class="profile hidden"><div class="campaign"><h2>انضم إلى عائلة WASALNI</h2><p>كل حاجة غالية عليك.. تستاهل ترجعلك.</p><div class="campaign-actions"><a class="campaign-btn whatsapp" href="https://wa.me/message/E4M7SKOKTCEEJ1" target="_blank" rel="noopener">◉ تواصل عبر واتساب</a><a class="campaign-btn facebook" href="https://www.facebook.com/share/19hFk28S6D/" target="_blank" rel="noopener">f صفحة فيسبوك</a></div></div><div class="card"><div class="brand">WASALNI | وصلني</div>
+<section id="publicProfile" class="profile hidden"><div class="card"><div class="brandline"><div class="brand">WASALNI | وصلني</div><div class="brand-sub">هويتك الرقمية .. وأمان مقتنياتك</div></div>
+<div class="promise">🛡️ كل حاجة غالية عليك.. تستاهل ترجعلك.</div>
+<div class="profile-hero" id="publicCover"></div>
 <img id="publicPhoto" class="profile-photo hidden" alt="صورة العميل"><h1 id="publicName">بيانات العميل</h1>
-<div class="public-actions">
-<a id="callTile" class="public-action call disabled" href="#"><span class="action-icon">☎</span><span>اتصال</span></a>
-<a id="whatsappTile" class="public-action whatsapp disabled" href="#" target="_blank" rel="noopener"><span class="action-icon">◉</span><span>واتساب</span></a>
-
+<div id="publicRole" class="profile-role">صاحب الحساب</div>
+<div class="primary-actions">
+<a id="whatsappTile" class="public-action whatsapp disabled" href="#" target="_blank" rel="noopener"><span class="action-icon brand-icon whatsapp-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path fill="currentColor" d="M24 3.5A19.5 19.5 0 0 0 7.2 33L5 43l10.2-2.7A19.5 19.5 0 1 0 24 3.5Zm0 35.2c-3 0-5.9-.8-8.4-2.4l-.6-.3-6 1.6 1.6-5.8-.4-.6A15.7 15.7 0 1 1 24 38.7Zm8.7-11.5c-.5-.3-2.8-1.4-3.3-1.6-.4-.1-.8-.2-1.1.3-.3.5-1.2 1.6-1.5 1.9-.3.3-.6.4-1.1.1-.5-.3-2-.8-3.8-2.4-1.4-1.2-2.4-2.8-2.7-3.3-.3-.5 0-.8.2-1.1l.8-.9c.3-.3.4-.5.5-.8.2-.3.1-.6 0-.9-.1-.3-1.1-2.6-1.5-3.5-.4-.9-.8-.8-1.1-.8h-.9c-.3 0-.9.1-1.3.6-.4.5-1.7 1.6-1.7 3.9s1.7 4.5 1.9 4.8c.2.3 3.3 5.1 8 7.1 1.1.5 2 .8 2.7 1 1.1.3 2.1.3 2.9.2.9-.1 2.8-1.1 3.2-2.2.4-1.1.4-2 .3-2.2-.1-.2-.4-.4-.9-.6Z"/></svg></span><span>واتساب</span></a>
+<a id="callTile" class="public-action call disabled" href="#"><span class="action-icon brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path fill="currentColor" d="M10 5h7l4 10-5 4c2.6 5.2 6.8 9.4 12 12l4-5 10 4v7c0 3-2.5 5-5.5 5C19 42 6 29 6 11c0-3.5 1.5-6 4-6Z"/><path d="M28 7c7 2 11 7 13 14M27 15c3.5 1 5.5 3.5 6.5 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></span><span>اتصال</span></a>
 </div>
-<div class="data"><span>الاتصال</span><strong><a id="publicPhone" href="#">—</a></strong></div>
-<div class="data"><span>واتساب</span><strong><a id="publicWhatsapp" href="#">—</a></strong></div>
-<div class="data"><span>شخص للطوارئ</span><strong id="publicEmergencyName">—</strong></div>
-<div class="data"><span>رقم الطوارئ</span><strong><a id="publicEmergencyPhone" href="#">—</a></strong></div>
-<p class="muted">هذه البيانات أتاحها صاحب الحساب لتسهيل التواصل عند الحاجة.</p></div>
+<div class="social-actions" id="socialActions">
+<a id="facebookTile" class="social-tile hidden" target="_blank" rel="noopener"><span class="brand-icon facebook-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#1877F2"/><path fill="#fff" d="M27 42V26h5l1-6h-6v-3.8c0-1.8.6-3 3.1-3H33V8c-1-.1-2.5-.3-4.7-.3-4.7 0-7.9 2.9-7.9 8.2V20h-5v6h5v16Z"/></svg></span><b>فيسبوك</b></a>
+<a id="instagramTile" class="social-tile hidden" target="_blank" rel="noopener"><span class="brand-icon instagram-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><defs><linearGradient id="iggrad" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ffb000"/><stop offset=".48" stop-color="#f00075"/><stop offset="1" stop-color="#7138ff"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#iggrad)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="24" cy="24" r="6.5" fill="none" stroke="#fff" stroke-width="3.5"/><circle cx="34" cy="14" r="2.3" fill="#fff"/></svg></span><b>إنستجرام</b></a>
+<a id="telegramTile" class="social-tile hidden" target="_blank" rel="noopener"><span class="brand-icon telegram-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#229ED9"/><path fill="#fff" d="m10 22 26-10c1.2-.5 2.3.3 1.9 1.8l-4.4 21c-.3 1.5-1.2 1.8-2.4 1l-7.4-5.5-3.6 3.5c-.4.4-.8.8-1.5.8l.5-7.6 13.8-12.5c.6-.5-.1-.8-.8-.3L15 25.1l-6.8-2.1c-1.5-.5-1.5-1.5 1.8-2.8Z"/></svg></span><b>تليجرام</b></a>
+</div>
+<div class="utility-actions">
+<a id="locationTile" class="utility-tile hidden" target="_blank" rel="noopener"><span class="brand-icon location-icon" aria-hidden="true"><svg viewBox="0 0 56 48"><path fill="#55a94d" stroke="#f5e7b5" stroke-width="1.5" d="M3 27 13 8h31l9 19-13 15H8Z"/><path fill="#f5f0df" d="m13 8 7 19-12 15h16l8-15-1-19Z"/><path fill="#2796df" d="m32 27 21 0-13 15H24Z"/><path fill="#e9d7a0" d="m3 27 29 0-8 15H8Z"/><path fill="#ef2424" d="M29 2c-7.2 0-12 5.2-12 12 0 9 12 21 12 21s12-12 12-21C41 7.2 36.2 2 29 2Z"/><circle cx="29" cy="14" r="4.2" fill="#111"/></svg></span><b>الموقع</b></a>
+<button id="saveContactTile" class="utility-tile" type="button"><span class="brand-icon contact-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="5" width="29" height="38" rx="5" fill="#d99a45"/><path d="M9 13H5m4 10H5m4 10H5" stroke="#d5dbe2" stroke-width="4" stroke-linecap="round"/><circle cx="23.5" cy="19" r="5" fill="#5a3824"/><path fill="#5a3824" d="M14 33c.5-5 4-8 9.5-8s9 3 9.5 8Z"/><circle cx="38" cy="37" r="9" fill="#13c86b"/><path d="M38 32v10m-5-5h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><b>حفظ جهة الاتصال</b></button>
+</div>
+<div class="payments hidden" id="paymentsSection"><h2>💳 وسائل الدفع</h2><div class="payment-actions">
+<a id="instapayTile" class="payment-tile instapay hidden" target="_blank" rel="noopener"><b>iP</b><span>InstaPay</span></a>
+<a id="walletTile" class="payment-tile wallet hidden"><b class="wallet-graphic" aria-hidden="true"><svg viewBox="0 0 60 48"><rect x="12" y="2" width="35" height="13" rx="3" transform="rotate(-8 12 2)" fill="#ffd32a" stroke="#fff0a6" stroke-width="1.5"/><rect x="5" y="9" width="38" height="13" rx="3" transform="rotate(5 5 9)" fill="#ef3f78" stroke="#ffb5ca" stroke-width="1.5"/><rect x="3" y="17" width="54" height="28" rx="6" fill="#7420ae" stroke="#d99cff" stroke-width="2"/><path d="M8 22h44" stroke="#e7b7ff" stroke-width="1.4" stroke-dasharray="3 3"/><path d="M39 27q7 4 0 8m4-11q10 7 0 14" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round"/></svg></b><span>المحفظة الإلكترونية</span></a>
+</div></div>
+<div class="profile-report"><button id="reportTile" class="public-action report" type="button"><span class="action-icon">✉</span><span>الإبلاغ عن العثور</span></button></div>
+<p class="profile-note">هذه البيانات أتاحها صاحب الحساب لتسهيل التواصل عند الحاجة.</p></div>
+<div id="publicReportCard" class="card hidden">
+<h2>هل عثرت على شيء يخص صاحب هذا الحساب؟</h2>
+<p class="muted">أرسل بلاغًا لصاحب الحساب لمساعدته في استعادة متعلقاته. لا تحتاج إلى إنشاء حساب.</p>
+<form id="publicReportForm">
+<div class="grid">
+<div class="field"><label for="finderName">اسمك *</label><input id="finderName" required maxlength="100" placeholder="اكتب اسمك"></div>
+<div class="field"><label for="finderPhone">رقم هاتفك *</label><input id="finderPhone" required maxlength="25" inputmode="tel" placeholder="01xxxxxxxxx" dir="ltr"></div>
+<div class="field" style="grid-column:1/-1"><label for="foundLocation">مكان العثور على الشيء</label><input id="foundLocation" maxlength="200" placeholder="مثال: محطة المترو أو اسم الشارع"></div>
+<div class="field" style="grid-column:1/-1"><label for="foundDescription">تفاصيل البلاغ *</label><input id="foundDescription" required maxlength="1000" placeholder="صف الشيء وأين وكيف عثرت عليه"></div>
+</div>
+<div class="actions"><button id="sendPublicReport" type="submit">إرسال البلاغ</button></div>
+<div id="publicReportMsg" class="status" role="status">لن يتم إرسال البلاغ إلا بعد تأكيدك.</div>
+</form>
+</div>
 <div class="foot">WASALNI — وصلني</div></section>
 <div class="foot">WASALNI © وصلني</div></main>
 <script>
-/* WASALNI early public-QR routing: run before any third-party library loads. */
-(function(){
-  try {
-    var u = new URL(window.location.href);
-    var h = new URLSearchParams(u.hash.replace(/^#\/?/, ''));
-    var id = (u.searchParams.get('id') || h.get('id') || '').trim();
-    if (id) {
-      ['setup','login','dashboard'].forEach(function(x){var e=document.getElementById(x);if(e)e.classList.add('hidden');});
-      var p=document.getElementById('publicProfile');
-      if(p)p.classList.remove('hidden');
-      var n=document.getElementById('publicName');
-      if(n)n.textContent='جارٍ تحميل بيانات صاحب الغرض...';
-      window.__WASALNI_PUBLIC_QR_ID__=id;
-    }
-  } catch(e) { /* Main application performs its own route validation. */ }
-})();
+// WASALNI resilient loader: Supabase is required for data; QR generation is lazy/optional.
+window.WASALNI_LOAD_LIBRARY = function(urls, globalName, label, timeoutMs=10000) {
+  if (window[globalName]) return Promise.resolve(window[globalName]);
+  const key = '__wasalni_loading_' + globalName;
+  if (window[key]) return window[key];
+  window[key] = new Promise((resolve, reject) => {
+    let index = 0;
+    const attempt = () => {
+      if (window[globalName]) return resolve(window[globalName]);
+      if (index >= urls.length) return reject(new Error(label + ' library could not be loaded'));
+      const script = document.createElement('script');
+      script.src = urls[index++]; script.async = true; script.crossOrigin = 'anonymous';
+      let settled = false;
+      const timer = setTimeout(() => { if (!settled) { settled=true; script.remove(); attempt(); } }, timeoutMs);
+      script.onload = () => { if (settled) return; settled=true; clearTimeout(timer); window[globalName] ? resolve(window[globalName]) : attempt(); };
+      script.onerror = () => { if (settled) return; settled=true; clearTimeout(timer); script.remove(); attempt(); };
+      document.head.appendChild(script);
+    };
+    attempt();
+  });
+  window[key].catch(() => { window[key] = null; });
+  return window[key];
+};
+window.WASALNI_SUPABASE_READY = window.WASALNI_LOAD_LIBRARY([
+  'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0',
+  'https://unpkg.com/@supabase/supabase-js@2.120.0',
+  'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2'
+], 'supabase', 'Supabase');
+window.WASALNI_QR_READY = null;
+window.WASALNI_ENSURE_QR = () => {
+  if (!window.WASALNI_QR_READY) window.WASALNI_QR_READY = window.WASALNI_LOAD_LIBRARY([
+    'https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js',
+    'https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js',
+    'https://unpkg.com/qrcodejs@1.0.0/qrcode.min.js'
+  ], 'QRCode', 'QR code', 8000);
+  return window.WASALNI_QR_READY;
+};
 </script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
-const WASALNI_BUILD='2026-11-18-campaign-ios-qr-fix-5';
-const $=id=>document.getElementById(id);let db=null,editingId=null,selectedPhoto=null;
+const WASALNI_BUILD='2026-12-07-cross-platform-v10';
+// Use the deployed origin so newly generated QR links stay on the same Cloudflare project.
+// Existing QR URLs are not rewritten; this only affects QR links generated from this deployment.
+const WASALNI_PUBLIC_BASE=location.origin;
+const $=id=>document.getElementById(id);let db=null,editingId=null,selectedPhoto=null,selectedCoverPhoto=null;
 const cfg=()=>({url:localStorage.getItem('wasalni_url')||'',key:localStorage.getItem('wasalni_key')||''});
 function msg(id,t,err=false){$(id).textContent=t;$(id).classList.toggle('error',err)}
 function show(id,on=true){$(id).classList.toggle('hidden',!on)}
 function setView(view){
- ['homeView','customersView'].forEach(id=>show(id,id===view));
- [['homeTab','homeView'],['customersTab','customersView']].forEach(([b,v])=>$(b).classList.toggle('active',v===view));
- if(view==='homeView')loadStats();if(view==='customersView')loadCustomers();
+ ['homeView','customersView','reportsView'].forEach(id=>show(id,id===view));
+ [['homeTab','homeView'],['customersTab','customersView'],['reportsTab','reportsView']].forEach(([b,v])=>$(b).classList.toggle('active',v===view));
+ if(view==='homeView')loadStats();if(view==='customersView')loadCustomers();if(view==='reportsView')loadReports();
 }
 function init(){
- // Fail closed: never expose the manager setup form on a public QR visit.
- show('setup',false);show('login',false);show('dashboard',false);show('publicProfile',false);
- const currentUrl=new URL(location.href);
- // Accept legacy query links (?id=12) and fragment links (#id=12).
- const hashParams=new URLSearchParams(currentUrl.hash.replace(/^#\/?/,''));
- const isPublic=(currentUrl.searchParams.get('id')||hashParams.get('id')||'').trim();
- if(isPublic){show('publicProfile');loadPublic(isPublic);return}
- const c=cfg();
+ const c=cfg(),isPublic=new URLSearchParams(location.search).get('id');
+ if(isPublic){show('setup',false);show('login',false);show('dashboard',false);show('publicProfile');loadPublic(isPublic);return}
  $('sbUrl').value=c.url;$('sbKey').value=c.key;show('customerFormCard',false);
- if(c.url&&c.key&&window.supabase){db=window.supabase.createClient(c.url,c.key);show('login');checkSession()}
+ if(c.url&&c.key&&window.supabase){db=window.supabase.createClient(c.url,c.key);show('setup',false);show('login');checkSession()}
  else{show('setup');show('login',false)}
 }
-$('saveConfig').onclick=()=>{const u=$('sbUrl').value.trim().replace(/\/$/,''),k=$('sbKey').value.trim();if(!u.startsWith('https://')||!k){msg('setupMsg','تأكد من رابط المشروع والمفتاح العام.',true);return}localStorage.setItem('wasalni_url',u);localStorage.setItem('wasalni_key',k);location.reload()};
+$('saveConfig').onclick=()=>{const u=$('sbUrl').value.trim().replace(/\/$/,''),k=$('sbKey').value.trim();if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(u)||!k){msg('setupMsg','تأكد من رابط مشروع Supabase والمفتاح العام.',true);return}if(!(k.startsWith('sb_publishable_')||k.split('.').length===3)){msg('setupMsg','استخدم Publishable key أو anon key العام فقط.',true);return}localStorage.setItem('wasalni_url',u);localStorage.setItem('wasalni_key',k);location.reload()};
+$('changeConfigBtn').onclick=()=>{const c=cfg();$('sbUrl').value=c.url;$('sbKey').value=c.key;show('login',false);show('dashboard',false);show('setup');msg('setupMsg','يمكنك تعديل بيانات الربط. لن تُحذف بيانات العملاء أو أكواد QR من قاعدة البيانات.');$('setup').scrollIntoView({behavior:'smooth',block:'start'});};
 $('clearConfig').onclick=()=>{localStorage.removeItem('wasalni_url');localStorage.removeItem('wasalni_key');location.reload()};
 async function checkSession(){const {data}=await db.auth.getSession();if(data.session){show('login',false);show('dashboard');setView('homeView')}else{show('login');show('dashboard',false)}}
 $('loginBtn').onclick=async()=>{msg('loginMsg','جارٍ تسجيل الدخول...');const {error}=await db.auth.signInWithPassword({email:$('email').value.trim(),password:$('password').value});if(error){msg('loginMsg','تعذر الدخول: '+error.message,true);return}show('login',false);show('dashboard');setView('homeView')};
 $('logoutBtn').onclick=async()=>{await db.auth.signOut();show('dashboard',false);show('login')};
-$('homeTab').onclick=()=>setView('homeView');$('customersTab').onclick=()=>setView('customersView');
+$('homeTab').onclick=()=>setView('homeView');$('customersTab').onclick=()=>setView('customersView');$('reportsTab').onclick=()=>setView('reportsView');
 $('addCustomerHome').onclick=()=>{setView('customersView');show('customerFormCard');clearForm();$('customerFormCard').scrollIntoView({behavior:'smooth'})};
-$('manageCustomersHome').onclick=()=>setView('customersView');
+$('manageCustomersHome').onclick=()=>setView('customersView');$('manageReportsHome').onclick=()=>setView('reportsView');
 $('newCustomerBtn').onclick=()=>{clearForm();show('customerFormCard');$('customerFormCard').scrollIntoView({behavior:'smooth'})};
 $('cancelNew').onclick=()=>show('customerFormCard',false);
 async function loadStats(){
  if(!db)return;
- $('customerCount').textContent='…';$('scanCount').textContent='…';msg('statsMsg','جارٍ تحديث الإحصائيات...');
+ $('customerCount').textContent='…';$('reportCount').textContent='…';$('scanCount').textContent='…';msg('statsMsg','جارٍ تحديث الإحصائيات...');
  const customers=await db.from('customers').select('id,qr_scans');
  if(customers.error){$('customerCount').textContent='—';$('scanCount').textContent='—';msg('statsMsg','تعذر قراءة العملاء: '+customers.error.message,true)}
  else{$('customerCount').textContent=customers.data.length;$('scanCount').textContent=customers.data.reduce((sum,c)=>sum+(Number(c.qr_scans)||0),0);msg('statsMsg','تم تحديث إحصائيات العملاء ومرات فتح صفحات QR.')}
-
+ const reports=await db.from('found_reports').select('id',{count:'exact',head:true});
+ if(reports.error){$('reportCount').textContent='—';$('reportsPageCount').textContent='—';msg('statsMsg','تعذر قراءة عدد البلاغات: '+reports.error.message,true)}
+ else{$('reportCount').textContent=reports.count??0;$('reportsPageCount').textContent=reports.count??0}
 }
-
-function values(){return {name:$('name').value.trim(),phone:$('phone').value.trim(),whatsapp:$('whatsapp').value.trim(),emergency_name:$('emergencyName').value.trim(),emergency_phone:$('emergencyPhone').value.trim()}}
-function clearForm(){['name','phone','whatsapp','emergencyName','emergencyPhone','photo'].forEach(x=>$(x).value='');$('photoPreview').textContent='';selectedPhoto=null;editingId=null;$('formTitle').textContent='إضافة عميل جديد';$('saveCustomer').textContent='حفظ العميل';$('photo').required=true;show('photoRequiredMark');show('cancelEdit',false);msg('formMsg','الاسم ورقم الهاتف والصورة مطلوبة عند تسجيل عميل جديد.')}
+async function loadReports(){
+ if(!db)return;msg('reportsMsg','جارٍ تحميل البلاغات...');$('reportsList').innerHTML='<div class="empty">جارٍ تحميل البلاغات...</div>';
+ const r=await db.from('found_reports').select('id,customer_id,customer_name,reporter_name,reporter_phone,message,created_at,status').order('created_at',{ascending:false});
+ if(r.error){$('reportsPageCount').textContent='—';$('reportsList').textContent='تعذر تحميل تفاصيل البلاغات: '+r.error.message;msg('reportsMsg','تعذر قراءة البلاغات.',true);return}
+ $('reportsPageCount').textContent=r.data.length;msg('reportsMsg','عدد البلاغات: '+r.data.length);
+ if(!r.data.length){$('reportsList').innerHTML='<div class="empty">لا توجد بلاغات حتى الآن.</div>';return}
+ $('reportsList').innerHTML='';
+ const labels={new:'جديد',contacted:'تم التواصل',received:'تم الاستلام'};
+ r.data.forEach(report=>{
+  const card=document.createElement('article');card.className='report-item';
+  const head=document.createElement('div');head.className='report-head';
+  const title=document.createElement('strong');title.textContent='بلاغ بخصوص: '+(report.customer_name||'عميل غير محدد');
+  const date=document.createElement('div');date.className='report-meta';date.textContent=report.created_at?new Date(report.created_at).toLocaleString('ar-EG'):'تاريخ غير متاح';head.append(title,date);card.append(head);
+  const meta=document.createElement('div');meta.className='report-meta';meta.textContent='المُبلّغ: '+(report.reporter_name||'غير مسجل')+' — الهاتف: '+(report.reporter_phone||'غير مسجل');card.append(meta);
+  const body=document.createElement('p');body.className='report-message';body.textContent=report.message||'لا توجد تفاصيل إضافية.';card.append(body);
+  const controls=document.createElement('div');controls.className='report-controls';const label=document.createElement('label');label.textContent='حالة البلاغ:';
+  const select=document.createElement('select');[['new','جديد'],['contacted','تم التواصل'],['received','تم الاستلام']].forEach(([value,text])=>{const opt=document.createElement('option');opt.value=value;opt.textContent=text;select.append(opt)});
+  select.value=labels[report.status]?report.status:'new';
+  select.onchange=async()=>{select.disabled=true;const {error}=await db.from('found_reports').update({status:select.value}).eq('id',report.id);select.disabled=false;if(error){alert('تعذر تحديث حالة البلاغ: '+error.message);select.value=report.status||'new';return}report.status=select.value;msg('reportsMsg','تم تحديث حالة البلاغ إلى: '+labels[select.value])};
+  controls.append(label,select);card.append(controls);$('reportsList').append(card);
+ });
+}
+$('refreshReports').onclick=loadReports;
+function values(){return {name:$('name').value.trim(),phone:$('phone').value.trim(),whatsapp:$('whatsapp').value.trim(),facebook_url:$('facebookUrl').value.trim(),instagram_url:$('instagramUrl').value.trim(),telegram_url:$('telegramUrl').value.trim(),location_url:$('locationUrl').value.trim(),instapay_url:$('instapayUrl').value.trim(),wallet_number:$('walletNumber').value.trim()}}
+function clearForm(){['name','phone','whatsapp','facebookUrl','instagramUrl','telegramUrl','locationUrl','instapayUrl','walletNumber','photo','coverPhoto'].forEach(x=>$(x).value='');$('photoPreview').textContent='';$('coverPreview').textContent='';$('isVerified').checked=false;selectedPhoto=null;selectedCoverPhoto=null;editingId=null;$('formTitle').textContent='إضافة عميل جديد';$('saveCustomer').textContent='حفظ العميل';$('photo').required=false;show('cancelEdit',false);msg('formMsg','الاسم ورقم الهاتف مطلوبان. الصور اختيارية.')}
 $('photo').onchange=()=>{const f=$('photo').files[0];if(!f){selectedPhoto=null;$('photoPreview').textContent='';return}if(!f.type.startsWith('image/')){msg('formMsg','اختار ملف صورة صالح.',true);$('photo').value='';selectedPhoto=null;return}if(f.size>1500000){msg('formMsg','حجم الصورة كبير. اختار صورة أقل من 1.5 ميجابايت.',true);$('photo').value='';selectedPhoto=null;return}const r=new FileReader();r.onload=()=>{selectedPhoto=r.result;$('photoPreview').innerHTML='<img class="customer-photo" src="'+selectedPhoto+'" alt="معاينة الصورة">'};r.readAsDataURL(f)};
+$('coverPhoto').onchange=()=>{const f=$('coverPhoto').files[0];if(!f){selectedCoverPhoto=null;$('coverPreview').textContent='';return}if(!f.type.startsWith('image/')){msg('formMsg','اختار ملف غلاف صالح.',true);$('coverPhoto').value='';selectedCoverPhoto=null;return}if(f.size>1500000){msg('formMsg','حجم صورة الغلاف كبير. اختار صورة أقل من 1.5 ميجابايت.',true);$('coverPhoto').value='';selectedCoverPhoto=null;return}const r=new FileReader();r.onload=()=>{selectedCoverPhoto=r.result;$('coverPreview').textContent='تم تجهيز صورة الغلاف.'};r.readAsDataURL(f)};
 $('cancelEdit').onclick=()=>{clearForm();show('customerFormCard',false)};
 $('cancelNew').onclick=()=>{clearForm();show('customerFormCard',false)};
 $('saveCustomer').onclick=async()=>{
  const v=values();if(!v.name||!v.phone){msg('formMsg','الاسم ورقم الهاتف مطلوبان.',true);return}
- if(!editingId&&!selectedPhoto){msg('formMsg','صورة العميل مطلوبة عند تسجيل عميل جديد.',true);$('photo').focus();return}
+ 
  msg('formMsg','جارٍ الحفظ...');$('saveCustomer').disabled=true;
  if(selectedPhoto)v.photo_data=selectedPhoto;
+ if(selectedCoverPhoto)v.cover_data=selectedCoverPhoto;
+ v.is_verified=$('isVerified').checked;
  let q=editingId?db.from('customers').update(v).eq('id',editingId):db.from('customers').insert(v);
  const {error}=await q;$('saveCustomer').disabled=false;if(error){msg('formMsg','لم يتم الحفظ: '+error.message,true);return}
  msg('formMsg','تم حفظ بيانات العميل بنجاح.');clearForm();show('customerFormCard',false);loadCustomers();loadStats()
@@ -219,17 +336,17 @@ async function loadCustomers(){
   msg('customersMsg','خطأ أثناء تحديث القائمة: '+(err?.message||String(err)),true);
  }finally{if(refresh)refresh.disabled=false}
 }
-function editCustomer(c){editingId=c.id;$('name').value=c.name||'';$('phone').value=c.phone||'';$('whatsapp').value=c.whatsapp||'';$('emergencyName').value=c.emergency_name||'';$('emergencyPhone').value=c.emergency_phone||'';selectedPhoto=null;$('photo').value='';$('photo').required=false;show('photoRequiredMark',false);$('photoPreview').textContent=c.photo_data?'الصورة الحالية محفوظة. اختار صورة جديدة لتغييرها.':'';$('formTitle').textContent='تعديل بيانات العميل';$('saveCustomer').textContent='حفظ التعديلات';msg('formMsg','يمكنك تعديل البيانات دون رفع صورة جديدة.');show('cancelEdit');show('customerFormCard');$('customerFormCard').scrollIntoView({behavior:'smooth'})}
+function editCustomer(c){editingId=c.id;$('name').value=c.name||'';$('phone').value=c.phone||'';$('whatsapp').value=c.whatsapp||'';$('facebookUrl').value=c.facebook_url||'';$('instagramUrl').value=c.instagram_url||'';$('telegramUrl').value=c.telegram_url||'';$('locationUrl').value=c.location_url||'';$('instapayUrl').value=c.instapay_url||'';$('walletNumber').value=c.wallet_number||'';selectedPhoto=null;selectedCoverPhoto=null;$('photo').value='';$('coverPhoto').value='';$('photo').required=false;$('isVerified').checked=!!c.is_verified;$('photoPreview').textContent=c.photo_data?'الصورة الحالية محفوظة. اختار صورة جديدة لتغييرها.':'';$('coverPreview').textContent=c.cover_data?'صورة الغلاف الحالية محفوظة. اختار صورة جديدة لتغييرها.':'';$('formTitle').textContent='تعديل بيانات العميل';$('saveCustomer').textContent='حفظ التعديلات';msg('formMsg','يمكنك تعديل البيانات دون رفع صورة جديدة.');show('cancelEdit');show('customerFormCard');$('customerFormCard').scrollIntoView({behavior:'smooth'})}
 async function toggleCustomer(c){const next=c.is_active===false;const action=next?'تفعيل':'تعطيل';if(!confirm('هل تريد '+action+' رمز QR للعميل '+c.name+'؟'))return;const {error}=await db.from('customers').update({is_active:next}).eq('id',c.id);if(error){alert('تعذر تغيير حالة QR: '+error.message);return}loadCustomers()}
-async function archiveCustomer(c){if(!confirm('سيتم أرشفة العميل '+c.name+' وتعطيل QR مع الاحتفاظ ببيانات العميل. هل تريد المتابعة؟'))return;const {error}=await db.from('customers').update({is_active:false}).eq('id',c.id);if(error){alert('تعذر أرشفة العميل: '+error.message);return}loadCustomers();loadStats()}
+async function archiveCustomer(c){if(!confirm('سيتم أرشفة العميل '+c.name+' وتعطيل QR مع الاحتفاظ ببياناته وبلاغاته. هل تريد المتابعة؟'))return;const {error}=await db.from('customers').update({is_active:false}).eq('id',c.id);if(error){alert('تعذر أرشفة العميل: '+error.message);return}loadCustomers();loadStats()}
 async function permanentlyDeleteCustomer(c){
- if(!confirm('تحذير: حذف نهائي للعميل '+c.name+' من قاعدة البيانات. لا يمكن التراجع عن هذا الإجراء. هل أنت متأكد؟'))return;
+ if(!confirm('تحذير: حذف نهائي للعميل '+c.name+' من قاعدة البيانات. لا يمكن التراجع عن هذا الإجراء. لن نحذف البلاغات تلقائيًا. هل أنت متأكد؟'))return;
  msg('customersMsg','جارٍ حذف العميل '+c.name+'...');
  try{
   const {data,error}=await db.from('customers').delete().eq('id',c.id).select('id');
   if(error){
    msg('customersMsg','فشل حذف العميل: '+error.message,true);
-   alert('لم يتم الحذف. رسالة Supabase: '+error.message+'\\n\\nإذا كانت الرسالة permission denied أو violates row-level security، فالمشكلة في سياسة DELETE. وإذا كانت foreign key، فهناك سجل مرتبط بالعميل في قاعدة البيانات.');
+   alert('لم يتم الحذف. رسالة Supabase: '+error.message+'\\n\\nإذا كانت الرسالة permission denied أو violates row-level security، فالمشكلة في سياسة DELETE. وإذا كانت foreign key، فهناك بلاغ مرتبط بالعميل.');
    return;
   }
   if(!data || data.length===0){
@@ -246,14 +363,12 @@ async function permanentlyDeleteCustomer(c){
  }
 }
 $('refreshBtn').addEventListener('click',()=>loadCustomers());
-function makeQr(c){
- // Use a fragment-based QR URL as a second transport for iOS/in-app browsers;
- // keep the old ?id= links working in init() for already printed QR codes.
- const url=location.origin+location.pathname+'#id='+encodeURIComponent(c.id);
+async function makeQr(c){
+ const url=WASALNI_PUBLIC_BASE+location.pathname+'?id='+encodeURIComponent(c.id);
  show('qrCard');
  $('qrArea').innerHTML='<strong>'+escapeHtml(c.name)+'</strong><p>رابط صفحة العميل:</p><p><a id="publicLink" href="'+url+'" target="_blank" rel="noopener" dir="ltr">'+url+'</a></p><div id="qrcode"></div><div class="actions" style="justify-content:center"><button id="downloadQr">تحميل صورة QR</button><button class="secondary" id="copyQr">نسخ رابط الصفحة</button><button class="secondary" id="openCustomer">فتح صفحة العميل</button></div><div id="qrMsg" class="muted">الرابط ظاهر بالأعلى حتى لو تعذر إنشاء صورة QR.</div>';
- try{if(typeof QRCode==='undefined')throw new Error('مكتبة QR غير متاحة');new QRCode($('qrcode'),{text:url,width:190,height:190,colorDark:'#102a43',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H})}
- catch(e){$('qrMsg').textContent='تعذر تحميل صورة QR تلقائيًا، لكن رابط صفحة العميل يعمل ويمكن نسخه.'}
+ try{await window.WASALNI_ENSURE_QR();new QRCode($('qrcode'),{text:url,width:190,height:190,colorDark:'#102a43',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H})}
+ catch(e){$('qrMsg').textContent='تعذر تحميل مولّد صورة QR الآن، لكن رابط صفحة العميل يعمل ويمكن نسخه. جرّب لاحقًا.'}
  $('downloadQr').onclick=()=>{const img=$('qrcode').querySelector('img'),canvas=$('qrcode').querySelector('canvas');const src=img?.src||(canvas?canvas.toDataURL('image/png'):null);if(!src){alert('صورة QR غير جاهزة. استخدم نسخ الرابط.');return}const a=document.createElement('a');a.href=src;a.download='WASALNI-'+c.id+'.png';a.click()};
  $('copyQr').onclick=async()=>{try{await navigator.clipboard.writeText(url);alert('تم نسخ الرابط')}catch(e){prompt('انسخ الرابط من هنا:',url)}};
  $('openCustomer').onclick=()=>window.open(url,'_blank');$('qrCard').scrollIntoView({behavior:'smooth'})
@@ -263,28 +378,109 @@ $('closeQr').onclick=()=>show('qrCard',false);
 let publicCustomerId=null,publicCustomerName="";
 async function loadPublic(id){
  publicCustomerId=Number(id);
- if(!Number.isInteger(publicCustomerId)||publicCustomerId<=0){$('publicName').textContent='رابط العميل غير صحيح.';return}
- const saved=cfg();const c={url:saved.url||'https://lovxejkttuyiveoakmbj.supabase.co',key:saved.key||'sb_publishable_hDhulF92IFmk-D-QhQY6qA_c49NGS73'};
- if(!window.supabase){$('publicName').textContent='تعذر تحميل مكتبة الاتصال. تحقق من الإنترنت ثم أعد المحاولة.';return}
+ if(!Number.isInteger(publicCustomerId)||publicCustomerId<=0){$('publicName').textContent='رابط العميل غير صحيح.';show('publicReportCard',false);return}
+ const c={url:'https://lovxejkttuyiveoakmbj.supabase.co',key:'sb_publishable_hDhulF92IFmk-D-QhQY6qA_c49NGS73'};
+ if(!window.supabase){showPublicRetry('تعذر تحميل مكتبة الاتصال. تحقق من الشبكة ثم أعد المحاولة.');return}
  db=window.supabase.createClient(c.url,c.key);
- const {data,error}=await db.rpc('get_customer_public',{p_id:String(id)});
+ let data=null,error=null;
+ try {
+  const result=await Promise.race([
+   db.rpc('get_customer_public',{p_id:String(id)}),
+   new Promise((_,reject)=>setTimeout(()=>reject(new Error('انتهت مهلة الاتصال بقاعدة البيانات')),15000))
+  ]);
+  data=result.data; error=result.error;
+ } catch (networkError) {
+  console.error(networkError);
+  showPublicRetry('تعذر تحميل البيانات بسبب مشكلة في الاتصال. تحقق من الشبكة ثم أعد المحاولة.');
+  return;
+ }
  const row=Array.isArray(data)?data[0]:data;
- if(error||!row){$('publicName').textContent='هذا الرمز غير متاح حاليًا. ربما تم تعطيله أو أن الرابط غير صحيح.';return}
- publicCustomerName=row.name||'';
+ if(error||!row){$('publicName').textContent='هذا الرمز غير متاح حاليًا. ربما تم تعطيله أو أن الرابط غير صحيح.';show('publicReportCard',false);return}
+ publicCustomerName=row.name||'';window.publicPhoneValue=row.phone||'';
  $('publicName').textContent=publicCustomerName||'بيانات العميل';
+ if(row.is_verified){const mark=document.createElement('span');mark.className='verified-mark';mark.textContent='✓';mark.setAttribute('aria-label','موثق');$('publicName').appendChild(mark)}
+ if(row.cover_data){$('publicCover').style.backgroundImage='url(\"'+row.cover_data+'\")'}else{$('publicCover').style.backgroundImage=''}
  if(row.photo_data){$('publicPhoto').src=row.photo_data;show('publicPhoto')}else{show('publicPhoto',false)}
- setPhone('publicPhone',row.phone);setPhone('publicWhatsapp',row.whatsapp,true);
  setActionTile('callTile',row.phone,false);setActionTile('whatsappTile',row.whatsapp||row.phone,true);
- $('publicEmergencyName').textContent=row.emergency_name||'غير مسجل';setPhone('publicEmergencyPhone',row.emergency_phone)
+ setOptionalLink('facebookTile',row.facebook_url);setOptionalLink('instagramTile',row.instagram_url);setOptionalLink('telegramTile',row.telegram_url);
+ setOptionalLink('locationTile',row.location_url);setOptionalLink('instapayTile',row.instapay_url);
+ const wallet=$('walletTile');if(row.wallet_number){show('walletTile');wallet.href='tel:'+String(row.wallet_number).replace(/[^0-9+]/g,'');wallet.onclick=(e)=>{e.preventDefault();copyWallet(row.wallet_number)}}else show('walletTile',false);
+ show('paymentsSection',!!(row.instapay_url||row.wallet_number));
 }
 function normalizeEgyptNumber(value){let n=String(value||'').replace(/[^0-9]/g,'');if(n.startsWith('0'))n='20'+n.slice(1);return n}
-function setActionTile(id,value,isWhatsApp){const el=$(id);const n=normalizeEgyptNumber(value);if(!n){el.classList.add('disabled');el.removeAttribute('href');return}el.classList.remove('disabled');el.href=isWhatsApp?'https://wa.me/'+n:'tel:+'+n}
-
+function setActionTile(id,value,isWhatsApp){const el=$(id);const n=normalizeEgyptNumber(value);el.onclick=null;if(!n){el.classList.add('disabled');el.setAttribute('aria-disabled','true');el.removeAttribute('href');return}el.classList.remove('disabled');el.removeAttribute('aria-disabled');el.href=isWhatsApp?'https://wa.me/'+n:'tel:+'+n;el.target=isWhatsApp?'_blank':'_self';el.rel=isWhatsApp?'noopener noreferrer':''}
+function showPublicRetry(message){
+ $('publicName').textContent=message;
+ show('publicReportCard',false);
+ let retry=$('publicRetryButton');
+ if(!retry){retry=document.createElement('button');retry.id='publicRetryButton';retry.type='button';retry.textContent='إعادة المحاولة';retry.style.cssText='display:block;margin:14px auto;padding:13px 24px;border-radius:12px;background:#b88a24;color:#080808;font-weight:bold;border:0;font-size:16px;cursor:pointer';$('publicProfile').appendChild(retry)}
+ retry.onclick=()=>{retry.disabled=true;retry.textContent='جارٍ إعادة المحاولة...';location.reload()};
+ window.addEventListener('online',()=>{retry.disabled=false;retry.textContent='إعادة المحاولة';},{once:true});
+ show('publicProfile',true);
+}
+function setOptionalLink(id,url){const el=$(id);if(url&&/^https:\/\//i.test(url)){el.href=url;show(id)}else{el.removeAttribute('href');show(id,false)}}
+async function copyWallet(number){try{await navigator.clipboard.writeText(String(number));alert('تم نسخ رقم المحفظة: '+number)}catch(e){prompt('انسخ رقم المحفظة:',number)}}
+$('saveContactTile').onclick=()=>{
+ const phone=String(window.publicPhoneValue||'').replace(/[^0-9+]/g,'');
+ if(!phone){alert('رقم الهاتف غير متاح لحفظ جهة الاتصال.');return}
+ const esc=v=>String(v||'').replace(/\\/g,'\\\\').replace(/,/g,'\\,').replace(/;/g,'\\;').replace(/\n/g,'\\n');
+ const vcard=['BEGIN:VCARD','VERSION:3.0','N:'+esc(publicCustomerName),'FN:'+esc(publicCustomerName),'TEL;TYPE=CELL:'+phone,'END:VCARD'].join('\r\n');
+ const blob=new Blob([vcard],{type:'text/vcard;charset=utf-8'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');a.href=url;a.setAttribute('type','text/vcard');a.download=(publicCustomerName||'WASALNI-contact')+'.vcf';
+ document.body.appendChild(a);
+ // iOS Safari often ignores the download attribute; opening the vCard URL displays Add to Contacts.
+ if(/iPad|iPhone|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1)){
+   const vcardTab=window.open(url,'_blank');
+   if(!vcardTab) window.location.href=url;
+ }else{a.click()}
+ setTimeout(()=>{URL.revokeObjectURL(url);a.remove()},60000);
+};
+$('reportTile').addEventListener('click',()=>{show('publicReportCard');$('publicReportCard').scrollIntoView({behavior:'smooth',block:'start'});$('finderName').focus()});
+$('publicReportForm').addEventListener('submit',async(e)=>{
+ e.preventDefault();
+ const finderName=$('finderName').value.trim();
+ const finderPhone=$('finderPhone').value.trim();
+ const description=$('foundDescription').value.trim();
+ const foundLocation=$('foundLocation').value.trim();
+ if(!publicCustomerId||!finderName||!finderPhone||!description){msg('publicReportMsg','من فضلك اكتب اسمك ورقم هاتفك وتفاصيل البلاغ.',true);return}
+ if(!confirm('هل تريد تأكيد إرسال البلاغ لصاحب الحساب؟'))return;
+ const btn=$('sendPublicReport');btn.disabled=true;msg('publicReportMsg','جارٍ إرسال البلاغ...');
+ const message=[description,foundLocation?('مكان العثور: '+foundLocation):''].filter(Boolean).join('\n');
+ let error=null;
+ try { const result=await Promise.race([db.from('found_reports').insert({customer_id:publicCustomerId,customer_name:publicCustomerName,reporter_name:finderName,reporter_phone:finderPhone,message}),new Promise((_,reject)=>setTimeout(()=>reject(new Error('انتهت مهلة الاتصال. أعد المحاولة عند استقرار الشبكة.')),20000))]); error=result.error; }
+ catch(networkError){error=networkError}
+ btn.disabled=false;
+ if(error){msg('publicReportMsg','لم يتم إرسال البلاغ: '+error.message,true);return}
+ $('publicReportForm').reset();msg('publicReportMsg','تم إرسال البلاغ بنجاح. شكرًا لمساعدتك!');
+});
 function setPhone(id,n,wa=false){const a=$(id);if(!n){a.textContent='غير مسجل';a.removeAttribute('href');return}a.textContent=n;const clean=String(n).replace(/[^0-9+]/g,'');a.href=wa?'https://wa.me/'+clean.replace(/^\+/,''):'tel:'+clean}
-init();
+// Paint the public QR profile immediately. Do not leave a black/empty screen
+// while the external Supabase library is downloading.
+const publicId = new URLSearchParams(location.search).get('id');
+const hasPublicId = publicId !== null;
+const savedConfig = cfg();
+if (hasPublicId) {
+  show('setup', false); show('login', false); show('dashboard', false);
+  show('publicProfile', true);
+  $('publicName').textContent = 'جارٍ تحميل بيانات صاحب الحساب...';
+  window.WASALNI_SUPABASE_READY.then(() => loadPublic(publicId)).catch(error => {
+    console.error(error);
+    show('publicProfile', true);
+    showPublicRetry('تعذر تحميل مكتبة الاتصال. قد تمنع الشبكة تحميلها؛ جرّب إعادة المحاولة أو شبكة أخرى.');
+  });
+} else if (!(savedConfig.url && savedConfig.key)) {
+  init();
+} else {
+  window.WASALNI_SUPABASE_READY.then(() => init()).catch(error => {
+    console.error(error);
+    show('setup'); show('login', false);
+    msg('setupMsg','تعذر تحميل مكتبة الاتصال. تحقق من الإنترنت ثم أعد المحاولة.',true);
+  });
+}
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js?v=20261118-campaign-ios-qr-fix-5',{updateViaCache:'none'}).then(reg=>reg.update()).catch(err => console.warn('PWA worker registration failed:', err));
+    navigator.serviceWorker.register('./sw.js?v=20261207-universal-v10',{scope:'./',updateViaCache:'none'}).then(reg=>reg.update()).catch(err => console.warn('PWA worker registration failed:', err));
   });
 }
 </script></body></html>
