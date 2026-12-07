@@ -4,10 +4,10 @@ const APP_SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './أيقونات/icon-192.png',
-  './أيقونات/icon-512.png',
-  './أيقونات/apple-touch-icon.png',
-  './أيقونات/icon.svg'
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/apple-touch-icon.png',
+  './icons/icon.svg'
 ];
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
